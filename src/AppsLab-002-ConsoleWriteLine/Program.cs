@@ -1,10 +1,9 @@
-﻿string name = "Michal Žiačik";
-Console.WriteLine(name);
-// Jednoriadkova poznámka
-/* viac
-riadkova
-poznamka
-*/
+﻿int mojeCislo = 10;
+string mojeSlovo = "Ahoj Svet!";
+bool mojaBoolHodnota = true;
+DateTime dnesnydatum = DateTime.Now;
+
+int sucet = mojeCislo + 5;
 
 int age = 15;
 Console.WriteLine(age);
