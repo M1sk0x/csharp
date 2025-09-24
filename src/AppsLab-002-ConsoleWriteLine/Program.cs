@@ -1,9 +1,4 @@
-﻿int mojeCislo = 10;
-string mojeSlovo = "Ahoj Svet!";
-bool mojaBoolHodnota = true;
-DateTime dnesnydatum = DateTime.Now;
-
-int sucet = mojeCislo + 5;
-
-int age = 15;
-Console.WriteLine(age);
+﻿string name = "Volám sa Michal";
+Console.WriteLine(name);
+string vek = "mám 15 rokov";
+Console.WriteLine(vek);
