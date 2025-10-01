@@ -104,4 +104,5 @@ else if (oper == "/")
 {
     sucet = n1 / n2;
 }
+Console.WriteLine($"Sucet:");
 Console.WriteLine(sucet);
