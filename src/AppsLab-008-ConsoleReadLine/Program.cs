@@ -80,29 +80,89 @@
 //    Console.WriteLine(" Fuj ! daj mi kocku");
 //}
 
-Console.WriteLine("Ahoj vitaj v Kalkulačke");
-string? prveCislo = Console.ReadLine();
-Console.WriteLine("Operacie ( +,-,*,/ )");
-string oper = Console.ReadLine();
-string? druheCislo = Console.ReadLine();
-int sucet;
-int n1 = int.Parse.(prveCislo);
-int n2 = int.Parse.(druheCislo);
-if (oper == "+")
+//Console.WriteLine("Ahoj vitaj v Kalkulačke");
+//string? prveCislo = Console.ReadLine();
+//Console.WriteLine("Operacie ( +,-,*,/ )");
+//string oper = Console.ReadLine();
+//string? druheCislo = Console.ReadLine();
+//int sucet;
+//int n1 = int.Parse.(prveCislo);
+//int n2 = int.Parse.(druheCislo);
+//if (oper == "+")
+//{
+//    sucet = n1 + n2;
+//}
+//else if (oper == "-")
+//{
+//    sucet = n1 - n2;
+//}
+//else if (oper == "*")
+//{
+//    sucet = n1 * n2;
+//}
+//else if (oper == "/")
+//{
+//    sucet = n1 / n2;
+//}
+//Console.WriteLine($"Sucet:");
+//Console.WriteLine(sucet);
+
+//string text = "qwerty";
+//text = "iny text";
+//text += "pridany text";
+
+//int vek = 10;
+//int vek1 = 20;
+//vek = 30;
+//vek += 5;
+
+//if (vek > 18)
+//{
+//    Console.WriteLine("Máš dostatočný vek");
+//}
+//else if (vek <= 18)
+//{
+//    Console.WriteLine("Si mladý");
+//}
+
+//Console.WriteLine("Napíš 1. číslo");
+//decimal cislo1 = int.Parse(Console.ReadLine());
+
+//Console.WriteLine("Zadajte 2. číslo");
+//decimal cislo2  = int.Parse(Console.ReadLine());
+
+//Console.WriteLine("Zadajte operaciu");
+//string operacia  = Console.ReadLine();
+
+//decimal vysledok = 0;
+
+//switch (operacia)
+//{
+//    case "-":
+//        vysledok = cislo1 - cislo2;
+//        break;
+
+//        case "+":
+//        vysledok = cislo1 + cislo2;
+//        break;
+
+//        case "*":
+//        vysledok = cislo1 * cislo2;
+//        break;
+
+//        case "/": 
+//        vysledok = cislo1 / cislo2;
+//        break;
+//}
+//Console.WriteLine($"výsledok je {vysledok}");
+
+int number = 3;
+
+string numberDescription = number switch
 {
-    sucet = n1 + n2;
-}
-else if (oper == "-")
-{
-    sucet = n1 - n2;
-}
-else if (oper == "*")
-{
-    sucet = n1 * n2;
-}
-else if (oper == "/")
-{
-    sucet = n1 / n2;
-}
-Console.WriteLine($"Sucet:");
-Console.WriteLine(sucet);
+    1 => "jeden",
+    2 => "dva",
+    3 => "tri",
+    _ => "neznáme číslo"
+};
+Console.WriteLine(numberDescription); //vypíše: tri
