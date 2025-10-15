@@ -12,7 +12,13 @@ public class WeatherStats
     /// <returns>Average temperature.</returns>
     public double AverageTemperature(double[] temperatures)
     {
-        throw new NotImplementedException();
+       double avarage = 0;
+        foreach (var temperature in temperatures)
+        {
+           avarage += temperature;
+        }
+       avarage /= temperatures.Length;
+        return avarage;
     }
 
     /// <summary>
@@ -22,7 +28,15 @@ public class WeatherStats
     /// <returns>Maximum temperature.</returns>
     public double MaxTemperature(double[] temperatures)
     {
-        throw new NotImplementedException();
+        double maximum = double.MinValue;
+        foreach (double temperature in temperatures)
+        {
+            if (temperature > maximum)
+            {
+                maximum = temperature;
+            }
+        }
+        return maximum;
     }
 
     /// <summary>
@@ -32,6 +46,14 @@ public class WeatherStats
     /// <returns>Minimum temperature.</returns>
     public double MinTemperature(double[] temperatures)
     {
-        throw new NotImplementedException();
+        double minimum = double.MinValue;
+        foreach (double temperature in temperatures)
+        {
+            if (temperature < minimum)
+            {
+                minimum = temperature;
+            }
+        }
+        return minimum;
     }
 }

@@ -42,20 +42,81 @@
 //    Console.WriteLine(number);
 //}
 
-int[] numbers = new int[] { 10, 300, 20, 40, 50 };
-string[] names = new string[] { "Janko", "Fero", "Miro", "Laco", "Palo" };
+//int[] numbers = new int[] { 10, 300, 20, 40, 50 };
+//string[] names = new string[] { "Janko", "Fero", "Miro", "Laco", "Palo" };
 
-string[,] matrix = new string[30, 5];
-matrix[0, 2] = "Janko";
-matrix[1, 2] = "Fero";
-matrix[25, 4] = "Miro";
+//string[,] matrix = new string[30, 5];
+//matrix[0, 2] = "Janko";
+//matrix[1, 2] = "Fero";
+//matrix[25, 4] = "Miro";
 
-for (int i = 0; i < 30; i++)
+//for (int i = 0; i < 30; i++)
+//{
+//    for (int j = 0; j < 5; j++)
+//    {
+//        Console.WriteLine(matrix[i, j] + ", ");
+//    }
+//    Console.WriteLine();
+//}
+
+//Console.WriteLine("*");
+//Console.WriteLine("**");
+//Console.WriteLine("***");
+//Console.WriteLine("****");
+//Console.WriteLine("*****");
+//Console.WriteLine("****");
+//Console.WriteLine("***");
+//Console.WriteLine("**");
+//Console.WriteLine("*");
+
+//string i = ("*");
+//while (i.Length < 5)
+//{
+//    Console.WriteLine(i);
+//    i = (i + "*");
+//}
+
+//List<int> numbers = new List<int>();
+//numbers.Add(42);
+
+//foreach (var number in numbers)
+//{
+//    Console.WriteLine(number);
+//}
+
+
+
+    Console.WriteLine("Zadaj čislo");
+string? prveCislo = Console.ReadLine();
+Console.WriteLine("Zadaj Operator (+, -, , /, %)");
+string oper = Console.ReadLine();
+Console.WriteLine("Zadaj čislo");
+string? druheCislo = Console.ReadLine();
+double n1 = double.Parse(prveCislo);
+double n2 = double.Parse(druheCislo);
+double sucet = 0;
+if (oper == "+")
 {
-    for (int j = 0; j < 5; j++)
-    {
-        Console.WriteLine(matrix[i, j] + ", ");
-    }
-    Console.WriteLine();
+    sucet = n1 + n2;
 }
-
+else if (oper == "-")
+{
+    sucet = n1 - n2;
+}
+else if (oper == "")
+{
+    sucet = n1 * n2;
+}
+else if (oper == "/")
+{
+    sucet = n1 / n2;
+}
+else if (oper == "%")
+{
+    sucet = n1 % n2;
+}
+else
+{
+    Console.WriteLine("Neplatna operacia!");
+    return;
+}
